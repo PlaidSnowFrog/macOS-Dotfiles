@@ -252,8 +252,8 @@
                      --subscribe window_title window_focus front_app_switched space_change
           
           sketchybar --add item control_center right \
-                     --set control_center icon="􀜊" \
-                           click_script="${control_center}"
+                     --set control_center icon="󰒓" \
+                           click_script="${control_center}" \
           
           sketchybar --add item gap1 right \
                      --set gap1 width=8 icon.drawing=off label.drawing=off
@@ -300,13 +300,6 @@
                                          background.border_width=1 \
                                          background.border_color=0xff45475a
           
-          sketchybar --add bracket control_bracket control_center \
-                     --set control_bracket background.color=0xff313244 \
-                                           background.corner_radius=8 \
-                                           background.height=24 \
-                                           background.border_width=1 \
-                                           background.border_color=0xff45475a
-
           sketchybar --update
         '';
       };
