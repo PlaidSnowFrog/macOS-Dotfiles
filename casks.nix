@@ -35,4 +35,6 @@
   "android-studio"
   "github"
   # "amethyst"
+  "dotnet-sdk"
+  "godot-mono"
 ]
