@@ -1,5 +1,4 @@
 [
-  "claude"
   "whatsapp"
   "obsidian"
   "crossover"
@@ -30,7 +29,6 @@
   "keka"
   "clion"
   "prismlauncher"
-  "lumo"
   "purge"
   "android-studio"
   "github"
