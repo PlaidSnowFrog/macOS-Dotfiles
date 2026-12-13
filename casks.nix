@@ -37,4 +37,5 @@
   # "amethyst"
   "dotnet-sdk"
   "godot-mono"
+  "mistral-vibe-app"
 ]
