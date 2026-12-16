@@ -33,7 +33,7 @@
   "android-studio"
   "github"
   # "amethyst"
-  "dotnet-sdk"
-  "godot-mono"
   "mistral-vibe-app"
+  "notprotonnot/notproton/notproton"
+  "sublime-text"
 ]
